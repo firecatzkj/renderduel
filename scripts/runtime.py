@@ -9,7 +9,8 @@ import torch
 
 def model_directory(name):
     default = Path(__file__).resolve().parents[1] / "models"
-    return Path(os.environ.get("RENDER_INDEX_MODELS", default)).expanduser() / name
+    root = os.environ.get("RENDERDUEL_MODELS") or os.environ.get("RENDER_INDEX_MODELS") or default
+    return Path(root).expanduser() / name
 
 
 class RamMonitor:

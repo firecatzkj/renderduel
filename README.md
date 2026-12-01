@@ -36,7 +36,7 @@ python -m pip install torch==2.9.1 torchvision==0.24.1 --index-url https://downl
 python -m pip install -r requirements.txt
 ```
 
-Put the model files under `models/` at the repository root. For models already on disk, set `RENDER_INDEX_MODELS` to their shared parent directory. You can also point `ZIMAGE_MODEL_DIR` directly to a separate Z-Image checkpoint. The runner uses local files. Obtain any required gated access through the model publisher.
+Put the model files under `models/` at the repository root. For models already on disk, set `RENDERDUEL_MODELS` to their shared parent directory. Existing setups using `RENDER_INDEX_MODELS` continue to work. You can also point `ZIMAGE_MODEL_DIR` directly to a separate Z-Image checkpoint. The runner uses local files. Obtain any required gated access through the model publisher.
 
 | Directory under `models/` | Checkpoint and required components | Tested settings |
 | --- | --- | --- |
