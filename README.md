@@ -1,16 +1,18 @@
-# Render Index
+# RenderDuel
 
 Compare four local text-to-image setups on 75 creative briefs. Every model received the same English text, pixel dimensions and seed for each brief. The first release contains 300 original PNGs generated on one RTX 4090 with 24 GB of VRAM and 32 GB of system memory.
 
+Browse the [live benchmark](https://renderduel.com/) to compare outputs and inspect the original prompts.
+
 ## View the results
 
-Download the [repository ZIP](https://github.com/firecatzkj/render-index/archive/refs/heads/main.zip), extract it and open **`results/index.html`** in a browser. All four outputs appear side by side with their generation times and peak allocated GPU memory. Click any image to inspect the full-resolution PNG. The report works offline.
+Download the [repository ZIP](https://github.com/firecatzkj/renderduel/archive/refs/heads/main.zip), extract it and open **`results/index.html`** in a browser. All four outputs appear side by side with their generation times and peak allocated GPU memory. Click any image to inspect the full-resolution PNG. The report works offline.
 
 To download with Git:
 
 ```sh
-git clone https://github.com/firecatzkj/render-index.git
-cd render-index
+git clone https://github.com/firecatzkj/renderduel.git
+cd renderduel
 ```
 
 ## Choose a brief
