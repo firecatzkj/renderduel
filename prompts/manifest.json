@@ -1,0 +1,24 @@
+{
+  "release": "v1.0-rc1",
+  "status": "prompts-designed",
+  "language": "en",
+  "task_type": "text-to-image",
+  "track": "fixed-prompt",
+  "seed": 42,
+  "models": ["MOSS-Image-SFT", "Z-Image Turbo", "Qwen 2.1 Turbo", "FLUX 3 Image Klein"],
+  "samples_per_model_per_case": 1,
+  "files": ["comics.json", "anime.json", "games.json", "ecommerce.json", "advertising.json"],
+  "planned_cases": 75,
+  "planned_outputs": 300,
+  "minimum_published_originals_per_category": 50,
+  "inputs": "Send the exact prompt in each case to every setup at the stated pixel dimensions. Use the declared seed for each run, including both members of the advertising placement pair. Record the actual setup, mandatory templates, runtime and memory.",
+  "image_counting": "Count one successful original image per distinct case and setup. Thumbnails, crops, repeats of a tile, and retries do not add images. Record failed runs and missing outputs explicitly.",
+  "vote_question": "Does this image meet the brief?",
+  "review": "Use the two required checks on each card. Inspect the complete original first. A wrong answer to the brief is a valid result and should remain visible.",
+  "inspection": {
+    "games/inventory": "Inspect a 64 by 64 pixel preview of the entire image with the same resizing method for all models. Keep the original available.",
+    "games/tiles": "Place unaltered copies edge to edge without offset or blending. Use a horizontal pair for the rails and a two-by-two repeat for the pavement and water.",
+    "advertising/copy-space": "Use a thirds guide on the original to inspect the requested copy area.",
+    "advertising/crop": "Use a square whose side equals the shorter image dimension. Center it for the picnic basket and balloon. Align it to the left edge for the coffee ad."
+  }
+}

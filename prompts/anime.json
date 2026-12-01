@@ -1,0 +1,206 @@
+{
+  "category": "anime",
+  "title": "Anime Character Art",
+  "subcategories": [
+    {
+      "id": "attributes",
+      "title": "Keep two characters distinct",
+      "reader_need": "I want each character to keep the right hair, clothes and belongings.",
+      "cases": [
+        {
+          "id": "anime-attributes-01",
+          "title": "Station platform duet",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw an anime key visual of two adult musicians waiting for a train. On the left, a woman with a white bob and green coat holds a violin. On the right, a man with a black ponytail and an orange jacket carries a trumpet. Show both full length, with the instrument cases at their feet.",
+          "required_checks": [
+            "The white-haired character wears green and holds the violin.",
+            "The black-haired character wears orange and carries the trumpet."
+          ]
+        },
+        {
+          "id": "anime-attributes-02",
+          "title": "Trading bookmarks",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Create a cel-shaded illustration of two adult librarians facing each other over a desk. The one in a blue cardigan offers a feather bookmark; the one in a yellow vest offers a pressed leaf. Capture the instant before they trade, with both objects clearly separated.",
+          "required_checks": [
+            "The blue cardigan belongs to the person holding the feather.",
+            "The yellow vest belongs to the person holding the distinct leaf."
+          ]
+        },
+        {
+          "id": "anime-attributes-03",
+          "title": "Back to back in the snow",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw two original anime expedition guides standing back to back in falling snow. The taller guide wears a red hood and holds a brass lantern at waist height. The shorter guide wears a white fur hat and looks through binoculars. Keep both faces in profile.",
+          "required_checks": [
+            "The taller guide has the red hood and lantern.",
+            "The shorter guide has the white hat and binoculars raised to the eyes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Draw convincing hands and contact",
+      "reader_need": "I need poses that show how the character uses an object.",
+      "cases": [
+        {
+          "id": "anime-contact-01",
+          "title": "The last tram",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw an anime key visual of an adult messenger running alongside a departing tram. One hand grips the tram's vertical grab rail; the other holds a white envelope against the chest. A red scarf streams behind the messenger. Use a side view that clearly shows both hands.",
+          "required_checks": [
+            "One hand visibly wraps around the vertical rail.",
+            "The other hand holds the envelope against the chest while the scarf trails behind."
+          ]
+        },
+        {
+          "id": "anime-contact-02",
+          "title": "Stringing the bow",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw an anime close-up of an adult cellist at rehearsal. The left fingertips press the strings on the fingerboard. The right hand holds the bow at the frog, and the bow hair crosses the strings near the bridge. Light the hands against a plain dark rehearsal room.",
+          "required_checks": [
+            "The left fingertips contact the strings on the fingerboard.",
+            "The right hand grips the frog and the bow hair meets the strings near the bridge."
+          ]
+        },
+        {
+          "id": "anime-contact-03",
+          "title": "Clipping the ticket",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Draw a cel-shaded portrait of an adult conductor clipping a train ticket. One hand holds the ticket by its edge. The other squeezes a metal hole punch around the opposite edge of that same ticket. Frame the hands in front of the uniform so the action is easy to see.",
+          "required_checks": [
+            "The ticket is held at one edge by one hand.",
+            "The punch in the other hand straddles the opposite edge of the same ticket."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "views",
+      "title": "Keep a design across views on one sheet",
+      "reader_need": "I need a single design sheet that describes one recognizable character.",
+      "cases": [
+        {
+          "id": "anime-views-01",
+          "title": "Raincoat turnaround",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Create an anime production sheet with two full-body views of the same adult lighthouse keeper on a plain background. Put the front view on the left and the back view on the right. Both have short silver hair, a yellow knee-length raincoat and green boots. A blue wave emblem appears only on the back.",
+          "required_checks": [
+            "The front is plain and the back bears the blue wave.",
+            "Both views retain the silver hair, yellow coat and green boots."
+          ]
+        },
+        {
+          "id": "anime-views-02",
+          "title": "Profile of a courier",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a two-view anime head sheet of one adult courier. At left show a frontal face wearing transparent round glasses and a cap with a short upturned brim. At right show a strict side profile wearing the same glasses and cap, with the glasses arm running back to the ear. Plain white background.",
+          "required_checks": [
+            "One view faces forward and the other is a strict profile.",
+            "Both retain the cap and round glasses, with a visible glasses arm in profile."
+          ]
+        },
+        {
+          "id": "anime-views-03",
+          "title": "The mechanic's uniform",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw one anime costume sheet with three full-body views of the same adult mechanic, front, side and back from left to right. Give the mechanic a short teal braid, gray boots and navy coveralls. A bright orange tool pouch hangs on the front of the belt and should disappear in the rear view.",
+          "required_checks": [
+            "The figure is shown front, side and back in the specified order with the teal braid and navy uniform.",
+            "The orange pouch is on the front of the belt and absent from the back view."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expression",
+      "title": "Show a change of emotion",
+      "reader_need": "I need a face and pose to communicate a specific reaction.",
+      "cases": [
+        {
+          "id": "anime-expression-01",
+          "title": "Before and after the applause",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw two anime bust portraits of the same adult singer with a dark bob and a silver collar pin. At left, before stepping onstage, her brow is furrowed and her lips pressed tight. At right, after applause, her eyebrows relax and she gives a broad open smile. Use the same camera angle and outfit.",
+          "required_checks": [
+            "The left face has a furrowed brow and closed, tight lips; the right has a relaxed brow and open smile.",
+            "Both portraits retain the bob and collar pin at the same viewing angle."
+          ]
+        },
+        {
+          "id": "anime-expression-02",
+          "title": "Hiding a laugh",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw an anime close-up of an adult cafe worker trying to suppress laughter during a quiet shift. Their eyes crinkle, one hand covers only the mouth, and the shoulders are raised. Leave both eyes and eyebrows fully visible.",
+          "required_checks": [
+            "One hand covers the mouth while leaving both eyes visible.",
+            "The crinkled eyes and raised shoulders convey suppressed laughter."
+          ]
+        },
+        {
+          "id": "anime-expression-03",
+          "title": "A sound in the rafters",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Draw an anime portrait of an adult stage technician who has just heard a noise overhead. Keep the chin tucked, the eyes glancing sharply upward and one eyebrow raised. The headlamp strapped to the forehead is visible but switched off.",
+          "required_checks": [
+            "Both eyes look upward while the chin stays tucked.",
+            "One eyebrow is raised and the visible headlamp is unlit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lighting",
+      "title": "Separate the character from a busy scene",
+      "reader_need": "I want a key visual that keeps its focal point under difficult lighting.",
+      "cases": [
+        {
+          "id": "anime-lighting-01",
+          "title": "Aquarium at closing time",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Draw an anime key visual of an adult aquarium attendant beside a dark tank. Cyan light from the tank illuminates the left side of the face. A warm doorway outlines the opposite shoulder. Keep the eye on the tank side visible and paint the rest of the room in low contrast.",
+          "required_checks": [
+            "The tank-facing side of the face is cyan-lit and its eye can be seen.",
+            "A separate warm rim follows the opposite shoulder."
+          ]
+        },
+        {
+          "id": "anime-lighting-02",
+          "title": "Crossing the paper lanterns",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a wide anime festival scene. In the foreground an adult dancer in navy raises an open white fan against an unlit patch of sky; hang glowing red lanterns on both sides while leaving a clear gap around the fan. Crowds in the background have softer outlines.",
+          "required_checks": [
+            "The open white fan is framed by a dark gap with no lantern overlapping it.",
+            "Red lanterns flank the gap and the foreground dancer has a clearer outline than the crowd."
+          ]
+        },
+        {
+          "id": "anime-lighting-03",
+          "title": "The eclipse lookout",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Create a square anime illustration of an adult astronomer seen in profile against an eclipsed sun. Place the thin ring of sunlight above the horizon and to the side of the head. Use its light to trace a bright edge along the dark nose and chin.",
+          "required_checks": [
+            "The ring of sunlight is visible beside the head, clear of the silhouette.",
+            "A thin bright edge describes the nose and chin of the dark profile."
+          ]
+        }
+      ]
+    }
+  ]
+}

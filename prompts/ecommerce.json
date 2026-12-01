@@ -1,0 +1,206 @@
+{
+  "category": "ecommerce",
+  "title": "E-commerce Product Imagery",
+  "subcategories": [
+    {
+      "id": "catalog",
+      "title": "Show the complete product clearly",
+      "reader_need": "I need a clean catalog image of a fictional product with useful framing.",
+      "cases": [
+        {
+          "id": "ecommerce-catalog-01",
+          "title": "Enamel kettle listing",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Photograph a single cream enamel kettle on seamless white for an online catalog. Turn it three quarters toward the camera, with the spout on the left and the full loop handle above. Leave white margin beyond the spout and above the handle; add only a soft contact shadow.",
+          "required_checks": [
+            "The entire left-facing spout and loop handle fit inside the frame with white margin.",
+            "One kettle sits on white with a visible contact shadow and no styling props."
+          ]
+        },
+        {
+          "id": "ecommerce-catalog-02",
+          "title": "Rolled umbrella",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Photograph one closed forest-green umbrella vertically on a pale gray product backdrop. Place its curved wooden handle at the top, fastened fabric strap around the middle and metal tip at the bottom. Pull back enough to show all three.",
+          "required_checks": [
+            "The top handle, central strap and bottom tip are all visible on one closed umbrella.",
+            "The upright umbrella fits fully inside the portrait frame."
+          ]
+        },
+        {
+          "id": "ecommerce-catalog-03",
+          "title": "A pair of canvas shoes",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Make a landscape catalog photograph of exactly two matching unbranded navy canvas shoes on white. Set one in a clean side profile with its toe to the right. Beside it turn the other shoe toward the camera to show the laces. Leave a slim gap between the shoes.",
+          "required_checks": [
+            "The two matching navy shoes are separate with a visible gap.",
+            "One gives a right-facing side view while the other displays the laces from the front."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Render different materials on one product",
+      "reader_need": "I need shoppers to see what a product appears to be made of.",
+      "cases": [
+        {
+          "id": "ecommerce-materials-01",
+          "title": "Frosted bottle, clear base",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Photograph a fictional refill bottle on a dark shelf. Its upper glass body is frosted and its thick base is polished clear. Stand a narrow red card behind the bottle so its edge blurs through the frost but appears sharper through the clear base.",
+          "required_checks": [
+            "One glass body has a frosted upper part and a visibly clear lower band.",
+            "The red card edge appears softer through the upper part than through the base."
+          ]
+        },
+        {
+          "id": "ecommerce-materials-02",
+          "title": "The travel mug finish",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Create a close studio photograph of an unbranded travel mug lying horizontally on a neutral surface. The left half is brushed stainless steel with fine parallel grain; the right half has a matte cork sleeve with small pores. Show the seam where they meet.",
+          "required_checks": [
+            "Parallel metallic grain and porous cork describe distinct halves of one mug.",
+            "A visible seam separates the two materials."
+          ]
+        },
+        {
+          "id": "ecommerce-materials-03",
+          "title": "Glazed pouring bowl",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Photograph a handmade ceramic pouring bowl tilted gently toward the camera. Its inside is glossy cobalt blue and catches a bright window reflection. The outside is unglazed sand-colored clay with a dry rough texture. Keep the lip and small pouring spout visible.",
+          "required_checks": [
+            "The blue interior shows a highlight while the sand-colored exterior looks rough and matte.",
+            "The lip and pouring spout are both visible on the same bowl."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "packaging",
+      "title": "Read the fictional package",
+      "reader_need": "I need the words and hierarchy on a package to survive the render.",
+      "cases": [
+        {
+          "id": "ecommerce-packaging-01",
+          "title": "Loose-leaf tea tin",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Photograph an upright cylindrical tea tin against muted sage paper. On the front put the large cream title \"FERN TEA\" above a smaller line \"MINT LEAF\". Center both lines on the tin and keep the full wording on its visible face.",
+          "required_checks": [
+            "The front reads FERN TEA and MINT LEAF with exact spelling.",
+            "FERN TEA is larger and sits above MINT LEAF; neither line wraps out of sight."
+          ]
+        },
+        {
+          "id": "ecommerce-packaging-02",
+          "title": "Two-line soap carton",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Make a portrait product photo of a closed pale blue soap carton. Print \"TIDE\" above \"BAR\" in large dark blue letters on the front. Put one small orange circle beneath the name. The visible side panel is plain pale blue.",
+          "required_checks": [
+            "TIDE is above BAR, both legible on the front.",
+            "One orange circle appears below the name and the visible side panel is plain."
+          ]
+        },
+        {
+          "id": "ecommerce-packaging-03",
+          "title": "Honey jar sizes",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Photograph two amber honey jars side by side on a light shelf, smaller on the left and larger on the right. Both front labels read \"HILL HONEY\". Under the name the smaller jar reads \"125 g\" and the larger reads \"250 g\". Face both labels forward.",
+          "required_checks": [
+            "Both labels read HILL HONEY.",
+            "125 g appears on the smaller left jar and 250 g on the larger right jar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bundles",
+      "title": "Show exactly what is in the box",
+      "reader_need": "I need a shopper to count and identify the parts in a bundle.",
+      "cases": [
+        {
+          "id": "ecommerce-bundles-01",
+          "title": "Coffee kit contents",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Make an overhead listing photograph of a fictional travel coffee kit on beige paper. Lay out exactly three separate pieces in a row: a metal filter on the left, a folded cotton pouch in the middle and a wooden scoop on the right. Keep gaps between pieces.",
+          "required_checks": [
+            "Exactly three separate pieces appear with visible gaps.",
+            "The filter, folded pouch and scoop are in the specified left-to-right order."
+          ]
+        },
+        {
+          "id": "ecommerce-bundles-02",
+          "title": "The spare ear tips",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Photograph an open mint-green earbud case with one white earbud seated in each recess. Below it arrange exactly two spare black silicone ear tips outside the case. Use a plain pale surface and no cables.",
+          "required_checks": [
+            "Two white earbuds are seated inside the open case.",
+            "Exactly two separate black spare tips lie outside and below the case."
+          ]
+        },
+        {
+          "id": "ecommerce-bundles-03",
+          "title": "Nested measuring bowls",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Photograph a measuring set from slightly above. Two terracotta bowls are nested together on the left so both rims can be counted. A third, smaller bowl from the set stands separately on the right. All three have contrasting white rims.",
+          "required_checks": [
+            "Two distinct white rims are visible in the left nested stack.",
+            "One smaller matching bowl stands alone on the right, for three bowls total."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "title": "Demonstrate how a product works",
+      "reader_need": "I need one photo to explain a practical feature.",
+      "cases": [
+        {
+          "id": "ecommerce-features-01",
+          "title": "The cable organizer",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Create a close product photograph of a wooden desk organizer with three open grooves. A single white charging cable is pressed into the center groove and runs out over the front edge of the desk. Leave the grooves on both sides empty.",
+          "required_checks": [
+            "The cable runs through the center groove and continues over the desk edge.",
+            "Two visibly empty grooves flank the occupied groove."
+          ]
+        },
+        {
+          "id": "ecommerce-features-02",
+          "title": "The tea infuser in use",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Photograph a clear glass mug seen from the side. A perforated steel infuser hangs inside from a chain hooked over the rim. Put the infuser below the amber waterline and leave the hook above the water where it meets the rim.",
+          "required_checks": [
+            "The perforated infuser is visible below the waterline through the glass.",
+            "Its chain leads up to a hook on the rim above the water."
+          ]
+        },
+        {
+          "id": "ecommerce-features-03",
+          "title": "A folding lamp hinge",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Photograph a folding desk lamp with its shade angled down over an open notebook. Show the circular brass hinge connecting the arm to the shade in sharp side view. The lit shade casts a pool of light on the page. Use a quiet gray background.",
+          "required_checks": [
+            "The brass hinge visibly joins the arm to the downward-tilted shade.",
+            "A pool of light falls from the shade onto the notebook."
+          ]
+        }
+      ]
+    }
+  ]
+}

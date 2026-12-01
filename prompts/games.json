@@ -1,0 +1,206 @@
+{
+  "category": "games",
+  "title": "Game Art",
+  "subcategories": [
+    {
+      "id": "inventory",
+      "title": "Read an inventory icon at small size",
+      "reader_need": "I need one item to remain recognizable in a 64-pixel inventory slot.",
+      "cases": [
+        {
+          "id": "games-inventory-01",
+          "title": "The forked key",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Paint a square RPG inventory icon of one brass key with a crescent-shaped bow and two widely separated teeth. Center it diagonally on flat dark blue. Use a thick silhouette and enough open space inside the crescent and between the teeth to read at 64 pixels. No lettering.",
+          "required_checks": [
+            "At 64 by 64 pixels the object reads as a key with a crescent bow.",
+            "Both teeth remain visibly separate at that size."
+          ]
+        },
+        {
+          "id": "games-inventory-02",
+          "title": "The cracked frost vial",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw a square inventory icon of a squat blue potion flask with a black stopper. A single thick white zigzag crack crosses the body. Enlarge the flask against a muted gray background so that the stopper and crack survive a 64-pixel preview.",
+          "required_checks": [
+            "At 64 by 64 pixels the black stopper is distinct from the blue flask.",
+            "A white zigzag is still visible across the flask at that size."
+          ]
+        },
+        {
+          "id": "games-inventory-03",
+          "title": "The folded field compass",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Illustrate a square game inventory icon of an open pocket compass seen from directly above. Place its round dial below the hinged lid, and mark the dial with one bold red needle. Use a plain charcoal background. Make both halves and the needle easy to see in a small inventory slot.",
+          "required_checks": [
+            "At 64 by 64 pixels a separate lid and circular dial are visible.",
+            "The red needle can be picked out on the dial at that size."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abilities",
+      "title": "Distinguish ability icons by shape",
+      "reader_need": "I need players to tell actions apart without reading text or relying on color.",
+      "cases": [
+        {
+          "id": "games-abilities-01",
+          "title": "Shield, sprint, recover",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Create a strip of three equal square ability icons for a fantasy game. From left to right use a barred shield for guard, a winged boot for sprint and a bandaged hand for heal. Render each as a single white pictogram on the same black ground. No text or numbers.",
+          "required_checks": [
+            "Three distinct white symbols appear in the order shield, boot, hand.",
+            "A bar, wing and bandage respectively distinguish the actions without color or text."
+          ]
+        },
+        {
+          "id": "games-abilities-02",
+          "title": "Recall spell",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Paint a square spell icon in two tones: a little house enclosed by one curling arrow that returns toward the front door. Leave a break in the arrow's loop so its pointed end can be seen. Use a clear silhouette on a dark field.",
+          "required_checks": [
+            "The house and the surrounding arrow can be seen separately.",
+            "A visible arrowhead points back toward the door across a break in the loop."
+          ]
+        },
+        {
+          "id": "games-abilities-03",
+          "title": "Three charges of a spell",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw three equal dark game UI tiles in a horizontal row. Repeat the same silver wand angled up to the right in each tile. Show one large star over the first tip, two over the second, three over the third. Keep the stars well apart. Use no numerals.",
+          "required_checks": [
+            "The same wand points up to the right in each of three tiles.",
+            "The star counts read one, two and three from left to right, with no numerals."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tiles",
+      "title": "Draw a tile that joins at the edges",
+      "reader_need": "I need a repeatable map texture or a modular piece whose edges I can inspect.",
+      "cases": [
+        {
+          "id": "games-tiles-01",
+          "title": "Cobblestone courtyard",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw a square, top-down seamless game texture of irregular pale cobblestones and dark mortar. Extend the same stone size and mortar spacing to all four edges. Distribute small moss flecks evenly. A two-by-two repeat should form one uninterrupted pavement with no frame.",
+          "required_checks": [
+            "A two-by-two repeat has no conspicuous straight seam along either join.",
+            "Stone size and mortar spacing stay comparable at the join and near the center."
+          ]
+        },
+        {
+          "id": "games-tiles-02",
+          "title": "The horizontal mine track",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw a square top-down pixel-art tile of a straight horizontal mine track on gravel. Two parallel steel rails run completely from left edge to right edge at one-third and two-thirds of the tile height. Place evenly spaced wooden sleepers beneath the rails. Use no border.",
+          "required_checks": [
+            "Both rails reach both side edges at matching heights in a horizontal repeat.",
+            "The sleeper rhythm continues across the join without a conspicuous doubled sleeper or gap."
+          ]
+        },
+        {
+          "id": "games-tiles-03",
+          "title": "Water around a lily pad",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw a square top-down water tile for a pond map. Put one intact lily pad near the center. Surround it with fine, low-contrast blue ripples of the same density up to every edge. Make the water repeat seamlessly on all sides and keep the lily entirely inside the tile.",
+          "required_checks": [
+            "In a two-by-two repeat each tile contains one whole lily pad.",
+            "The water shows no obvious border or abrupt brightness step at the shared edges."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "title": "Show the route through a location",
+      "reader_need": "I need a concept image that communicates where a player could go.",
+      "cases": [
+        {
+          "id": "games-navigation-01",
+          "title": "Path to the observatory",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Paint a side-scrolling adventure-game background. A walkable stone path enters at lower left, crosses a narrow stream over one small bridge, and ends at the lit door of an observatory at right. Use a lighter value for the path so its route reads through the dusk.",
+          "required_checks": [
+            "A continuous path is traceable from the left across the bridge to the door.",
+            "The stream passes beneath the bridge and the observatory entrance is visible."
+          ]
+        },
+        {
+          "id": "games-navigation-02",
+          "title": "Two exits in the clock tower",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Paint an isometric game room inside a clock tower. An open green door is at floor level on the left wall. A warm orange hatch opens onto a balcony high on the right wall. A ladder runs from the floor all the way to that balcony. Keep the floor and both exits visible.",
+          "required_checks": [
+            "The low green door and elevated orange hatch occupy distinct levels.",
+            "The ladder visibly connects the floor and the hatch balcony."
+          ]
+        },
+        {
+          "id": "games-navigation-03",
+          "title": "Map of the ferry landing",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a top-down game location map of two small islands separated by a channel. The west island has a mill; the east island has an orchard. Give each island one dock facing the other across open water. Put a ferry halfway between the docks, with no bridge.",
+          "required_checks": [
+            "Two distinct islands carry a mill on the left and an orchard on the right.",
+            "Two opposing docks face the ferry in the unbridged channel."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prop-states",
+      "title": "Communicate a prop's gameplay state",
+      "reader_need": "I need players to recognize what can be used, opened or harvested.",
+      "cases": [
+        {
+          "id": "games-prop-states-01",
+          "title": "The same chest, unlocked",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a single game prop sheet with two views side by side at the same scale and angle. On the left a squat wooden chest is closed, its iron padlock hanging from the latch. On the right the same chest is open, the padlock rests on the floor, and blue cloth lines the interior.",
+          "required_checks": [
+            "The left chest is closed and padlocked; the right is open with its padlock on the floor.",
+            "Both share the squat wooden shape and the blue lining is visible in the open one."
+          ]
+        },
+        {
+          "id": "games-prop-states-02",
+          "title": "Lever in the on position",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Illustrate a front-facing control prop for a puzzle game. A long handle is pushed into the right-hand notch of a two-notch metal gate. A lamp directly above the right notch glows amber. A matching lamp above the empty left notch is dark. Frame the complete apparatus.",
+          "required_checks": [
+            "The handle sits in the right notch and the left notch is empty.",
+            "The right lamp glows while the corresponding left lamp is dark."
+          ]
+        },
+        {
+          "id": "games-prop-states-03",
+          "title": "A harvested moonflower",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Paint two game herb sprites side by side on the same flat ground color. At left, three silver blossoms grow on a forked purple stem above two broad leaves. At right draw the harvested plant with the same leaves and stem, ending in three short cut stalks.",
+          "required_checks": [
+            "The left plant carries three flowers and the right shows three cut stalks.",
+            "Both plants keep the forked purple stem and the two broad leaves."
+          ]
+        }
+      ]
+    }
+  ]
+}

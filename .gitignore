@@ -1,0 +1,14 @@
+# Local credentials, tools and generated runs
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+models/
+outputs/
+*.safetensors
+*.gguf
+*.ckpt
+*.pem
+*.key
+*.log

@@ -1,0 +1,206 @@
+{
+  "category": "comics",
+  "title": "Manga & Comics",
+  "subcategories": [
+    {
+      "id": "sequence",
+      "title": "Make the sequence readable",
+      "reader_need": "I need a reader to understand what changed without a caption.",
+      "cases": [
+        {
+          "id": "comics-sequence-01",
+          "title": "The light comes on",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a two-panel black-and-white comic strip, read left to right. On the left a bike courier in a striped scarf reaches for the switch on a dark desk lamp. On the right the same courier leans over a map under the glowing lamp. Use the pool of light on the paper to tell the story without words.",
+          "required_checks": [
+            "The lamp changes from dark on the left to lit over the map on the right.",
+            "The striped-scarf courier appears in both panels; the story has no written explanation."
+          ]
+        },
+        {
+          "id": "comics-sequence-02",
+          "title": "The runaway orange",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw three wordless comic panels in a horizontal row. First an orange rolls off a market counter. Then it bounces on the pavement. Finally it lands in an open shopping bag on the ground. Keep the orange as the only spot of color in the ink drawing.",
+          "required_checks": [
+            "Three panels show the orange leaving the counter, bouncing and landing in the bag, in that order.",
+            "The orange is the only colored object throughout."
+          ]
+        },
+        {
+          "id": "comics-sequence-03",
+          "title": "Right to left at the bakery",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Draw a manga page with two small panels in the top row and one wide bottom panel. Begin at top right with a baker carrying a closed cake box. At top left the baker raises the lid. In the bottom panel a kitten peeks out of the open box. Use black ink and no words.",
+          "required_checks": [
+            "The closed box is at top right and its opening is at top left.",
+            "The final wide panel below shows the kitten emerging from the box."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "Give each line to its speaker",
+      "reader_need": "I need readers to know who said what.",
+      "cases": [
+        {
+          "id": "comics-dialogue-01",
+          "title": "Who has the key?",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw one ink comic panel at a station counter. On the left, a traveler in a striped cap asks \"THE KEY?\" On the right, a clerk with round glasses holds up a key and replies \"RIGHT HERE.\" Give each line its own balloon with a tail ending at the speaker.",
+          "required_checks": [
+            "Both lines are legible with the requested wording and punctuation.",
+            "The question points to the traveler and the reply points to the clerk."
+          ]
+        },
+        {
+          "id": "comics-dialogue-02",
+          "title": "A thought on the bus",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw a single comic panel of a lone commuter on a bus holding wet concert tickets. A thought bubble linked to her by small circles reads \"NOT AGAIN.\" A rectangular caption at the top reads \"MONDAY\". Keep the tickets and her face visible.",
+          "required_checks": [
+            "MONDAY is in a rectangular caption and NOT AGAIN. is in a thought bubble.",
+            "A chain of small circles links the thought to the commuter; the wet tickets are visible."
+          ]
+        },
+        {
+          "id": "comics-dialogue-03",
+          "title": "The radio speaks",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a quiet comic panel inside a lighthouse. An old radio on the left crackles \"COME IN.\" in a jagged balloon pointing to its speaker grille. The keeper on the right listens without speaking. Through a round window the sea is calm.",
+          "required_checks": [
+            "COME IN. is legible in a jagged balloon pointing to the radio.",
+            "The visible keeper has no speech balloon."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "continuity",
+      "title": "Keep props and characters consistent within a page",
+      "reader_need": "I need costume and prop details to survive a change of shot.",
+      "cases": [
+        {
+          "id": "comics-continuity-01",
+          "title": "The chipped cup",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw two adjacent ink panels. In the first, a potter in a dotted apron lifts a white mug with a star painted below a distinct chip in its rim. In the second, show a close-up of that same side of the mug between the potter's fingers. Keep the chip and star visible in both shots.",
+          "required_checks": [
+            "Both panels show one chipped rim above the same star marking.",
+            "The second panel moves close enough to show fingers holding the marked mug."
+          ]
+        },
+        {
+          "id": "comics-continuity-02",
+          "title": "Patch on the satchel",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a two-panel adventure comic. A postal worker with a braided ponytail and a square satchel walks toward us on the left. On the right show her in profile posting a letter. The outward face of the satchel bears one white crescent patch, visible in both panels.",
+          "required_checks": [
+            "The same braid and crescent-marked square bag appear in both views.",
+            "The first view is frontal; the second is a side view of posting a letter."
+          ]
+        },
+        {
+          "id": "comics-continuity-03",
+          "title": "Glasses in the rain",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Make a vertical strip of two silent panels. Above, a violinist with round glasses and a checked jacket stands in rain holding a closed violin case. Below, the violinist is seated under an awning drying the same glasses on a cloth; the checked jacket and closed case are still visible.",
+          "required_checks": [
+            "Glasses move from the face to the cloth in the lower panel.",
+            "The checked jacket and closed violin case remain identifiable in both panels."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staging",
+      "title": "Stage actions and sight lines",
+      "reader_need": "I need readers to follow interactions across the frame.",
+      "cases": [
+        {
+          "id": "comics-staging-01",
+          "title": "Over the counter",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw one silent side-view comic panel. A florist on the left passes a single sunflower across a counter to a cyclist on the right. Both hold opposite ends of the same stem. Keep their hands clear of the counter edge and the flower head visible.",
+          "required_checks": [
+            "Each person holds a different part of one continuous sunflower stem.",
+            "Both gripping hands and the flower head can be inspected."
+          ]
+        },
+        {
+          "id": "comics-staging-02",
+          "title": "What the cat can see",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a wide silent comic panel from floor level. A cat crouches beneath a bench at left, looking through the gap between a traveler's boots toward a moth on a suitcase at right. Leave a clear line of sight from the cat to the moth.",
+          "required_checks": [
+            "The cat is under the bench and the moth is on the suitcase.",
+            "The open gap between the boots lies on the visible cat-to-moth sight line."
+          ]
+        },
+        {
+          "id": "comics-staging-03",
+          "title": "Waiting behind the door",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw a cutaway comic panel of a dressing room and the hallway outside. A performer is inside tying a bow tie. A stagehand raises a hand to knock on the hallway side of the closed door. Show both faces in separate spaces without either person seeing the other.",
+          "required_checks": [
+            "The closed door separates the two visible people.",
+            "The performer handles the bow tie and the stagehand raises a hand to knock."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ink",
+      "title": "Keep forms readable in ink",
+      "reader_need": "I need a panel to survive black-and-white reproduction.",
+      "cases": [
+        {
+          "id": "comics-ink-01",
+          "title": "The night ferry",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Draw a black-and-white ink panel of a night ferry. A deckhand in a dark coat stands before a dark smokestack, pulling a thick rope. Outline the coat with a thin white rim where it overlaps the stack. Keep the rope visible against the coat.",
+          "required_checks": [
+            "A white edge separates the coat from the dark stack at their overlap.",
+            "The rope can be followed across the coat to the deckhand's hands."
+          ]
+        },
+        {
+          "id": "comics-ink-02",
+          "title": "Three values on the stairs",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Draw a wordless vertical manga panel looking up a stairwell. A solid black banister cuts across a pale figure on a mid-gray screentone landing. Use only paper white, solid ink and dot screen to separate the three large forms.",
+          "required_checks": [
+            "The banister is solid black, the figure pale and the landing screened.",
+            "Dots are visible in the landing when inspected at full size."
+          ]
+        },
+        {
+          "id": "comics-ink-03",
+          "title": "Rain beyond the awning",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a black-and-white street panel. A vendor reads a newspaper under a striped awning at left; at right a cyclist rides through heavy rain. Use diagonal rain strokes only in the exposed street. Leave the sheltered reader and newspaper free of rain strokes.",
+          "required_checks": [
+            "Diagonal rain marks are visible in the open street and stop at the shelter.",
+            "The sheltered reader and the exposed cyclist are both recognizable."
+          ]
+        }
+      ]
+    }
+  ]
+}

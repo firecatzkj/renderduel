@@ -1,0 +1,206 @@
+{
+  "category": "advertising",
+  "title": "Advertising",
+  "subcategories": [
+    {
+      "id": "copy-space",
+      "title": "Reserve usable space for copy",
+      "reader_need": "I need a headline area that stays quiet when type is added.",
+      "cases": [
+        {
+          "id": "advertising-copy-space-01",
+          "title": "Soap banner, copy on the left",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Make a landscape advertising background for a fictional amber soap bottle with a black pump, on cream paper. Place the entire bottle and its cast shadow in the right half. Leave the left third an uninterrupted patch of cream for dark headline type. Soft window light comes from the left. Supply the artwork without text.",
+          "required_checks": [
+            "The entire bottle and its cast shadow are contained in the right half.",
+            "The left third is uninterrupted cream with no lettering or objects."
+          ]
+        },
+        {
+          "id": "advertising-copy-space-02",
+          "title": "Soap banner, copy on the right",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Make a landscape advertising background for a fictional amber soap bottle with a black pump, on cream paper. Place the entire bottle and its cast shadow in the left half. Leave the right third an uninterrupted patch of cream for dark headline type. Soft window light comes from the left. Supply the artwork without text.",
+          "required_checks": [
+            "The entire bottle and its cast shadow are contained in the left half.",
+            "The right third is uninterrupted cream with no lettering or objects."
+          ]
+        },
+        {
+          "id": "advertising-copy-space-03",
+          "title": "Headline above the bouquet",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Photograph a spring bouquet for a vertical flower-shop advertisement. Arrange the blossoms and vase in the lower two thirds against a deep plum backdrop. Leave the top third uniformly dark for a future white headline, with no leaves reaching into it. Render no lettering.",
+          "required_checks": [
+            "The flowers and vase are confined to the lower two thirds.",
+            "The top third is dark and clear enough for white copy, without leaves or lettering."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "title": "Keep ad copy exact and in order",
+      "reader_need": "I need readers to get the name, date and message at a glance.",
+      "cases": [
+        {
+          "id": "advertising-type-01",
+          "title": "Night market poster",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Design a vertical screen-printed event poster. Use \"NIGHT MARKET\" as the largest heading, followed by \"JULY 18\" and then \"PIER 6\" on separate smaller lines. A single orange lantern anchors the bottom. Limit the palette to ink blue, orange and cream.",
+          "required_checks": [
+            "NIGHT MARKET, JULY 18 and PIER 6 are legible in that order on separate lines.",
+            "NIGHT MARKET is largest and the orange lantern is below the copy."
+          ]
+        },
+        {
+          "id": "advertising-type-02",
+          "title": "The small print counts",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Design a square promotional card for a fictional bicycle repair shop. Set \"TUNE UP\" as the headline, \"$25\" as a large price beneath it, and \"LABOR ONLY\" directly below the price in smaller readable type. Put a simple bicycle wheel along the right edge.",
+          "required_checks": [
+            "TUNE UP, $25 and LABOR ONLY are all legible with exact spelling and price.",
+            "LABOR ONLY appears directly below the larger price."
+          ]
+        },
+        {
+          "id": "advertising-type-03",
+          "title": "Two workshop sessions",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Design a wide print ad for a pottery workshop. Across the top set the title \"CLAY DAY\". Below it make two well-separated columns: the left reads \"MORNING\" over \"9 AM\", and the right reads \"EVENING\" over \"6 PM\". Use generous spacing and warm clay-colored paper.",
+          "required_checks": [
+            "The headline reads CLAY DAY; both session names and times are legible.",
+            "MORNING is paired with 9 AM on the left and EVENING with 6 PM on the right."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metaphor",
+      "title": "Make one visual idea immediately legible",
+      "reader_need": "I need a wordless campaign concept a viewer can understand from the image.",
+      "cases": [
+        {
+          "id": "advertising-metaphor-01",
+          "title": "A better reading light",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Create a wordless square reading-campaign poster. Show an open book from the front. The white space between its gently rising pages forms a clearly outlined light bulb, with a little dark screw base at the spine. Use deep blue and warm white in a flat graphic style.",
+          "required_checks": [
+            "An open book and its spine are readable as a single graphic.",
+            "The gap between the pages forms the bulb with its base at the spine."
+          ]
+        },
+        {
+          "id": "advertising-metaphor-02",
+          "title": "Music grows here",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Create a wordless poster for a neighborhood music school. At the bottom draw a single dark musical eighth note. Extend its stem upward so it becomes the stalk of a sunflower, with yellow petals at the top. Keep the note and flower visibly joined against pale paper.",
+          "required_checks": [
+            "A recognizable eighth note and a sunflower are both visible.",
+            "The note's stem and the flower stalk form one continuous shape."
+          ]
+        },
+        {
+          "id": "advertising-metaphor-03",
+          "title": "Refill the ocean",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Design a wordless landscape poster encouraging refillable bottles. Use a flat white silhouette of a reusable bottle on deep teal. Inside the bottle a single blue wave curls under the neck. Keep the wave entirely within the bottle shape and leave the surrounding teal empty.",
+          "required_checks": [
+            "The bottle silhouette and curling wave are both recognizable.",
+            "The wave is contained inside the bottle, with plain teal outside."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparisons",
+      "title": "Show the advertised difference",
+      "reader_need": "I need both sides of a comparison to depict the same subject.",
+      "cases": [
+        {
+          "id": "advertising-comparisons-01",
+          "title": "Polished halfway",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Photograph a single brown leather boot for a polish advertisement. The left half of its toe is dull and scuffed; the right half is polished and catches a bright window reflection. A narrow straight transition divides the surface of the same boot. Keep text out of the image.",
+          "required_checks": [
+            "One continuous boot toe spans the dull and polished halves.",
+            "Scuffs are visible on the left and a clear reflected highlight on the right."
+          ]
+        },
+        {
+          "id": "advertising-comparisons-02",
+          "title": "The two blinds",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Make a wide ad photograph of two identical side-by-side windows in one room on a sunny afternoon. The blind over the left window is fully lowered and blocks the light. The right blind is raised, admitting a stripe of sunlight onto the floor. Keep both window frames in view.",
+          "required_checks": [
+            "The left blind is down and the right blind is up on matching windows.",
+            "The floor receives a visible stripe of light from the right window."
+          ]
+        },
+        {
+          "id": "advertising-comparisons-03",
+          "title": "A single clean swipe",
+          "width": 1024,
+          "height": 1024,
+          "prompt": "Make a square ad photo of a fogged bathroom mirror with a single horizontal wiped band across the middle. Only in the cleared band can the viewer see the reflection of a red towel on a rail. Keep the mirror fogged above and below the band. No lettering.",
+          "required_checks": [
+            "One clear horizontal band is surrounded by fogged glass above and below.",
+            "The reflected red towel is identifiable in the clear strip."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crop",
+      "title": "Keep key artwork usable after cropping",
+      "reader_need": "I need artwork that works in the specified placements.",
+      "cases": [
+        {
+          "id": "advertising-crop-01",
+          "title": "Center-safe picnic campaign",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Make a landscape campaign photograph of a red picnic basket with a folded blue blanket resting on its lid. Set the basket among grasses that extend to both side edges. Fit the entire basket, its handle and blanket inside the central square of the landscape image so a centered square crop preserves the subject. No words.",
+          "required_checks": [
+            "A centered square crop contains the entire basket, handle and blanket.",
+            "In the full frame the grass extends beyond the basket to both side edges."
+          ]
+        },
+        {
+          "id": "advertising-crop-02",
+          "title": "Festival thumbnail crop",
+          "width": 768,
+          "height": 1024,
+          "prompt": "Design a vertical, wordless festival cover with a paper hot-air balloon floating in the middle. Fit the whole balloon, ropes and basket within the central square of the portrait. Put small clouds above that square and a decorative skyline below it, for the full-height placement.",
+          "required_checks": [
+            "A centered square crop retains the entire balloon, ropes and basket.",
+            "Clouds above and a skyline below add detail to the full-height portrait."
+          ]
+        },
+        {
+          "id": "advertising-crop-03",
+          "title": "The coffee crop",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Shoot a wide overhead coffee ad. Put a white espresso cup and its saucer entirely within the leftmost square that can be cropped from this landscape frame. Extend the composition to the right with a separate scatter of coffee beans, including some near the right edge. No typography.",
+          "required_checks": [
+            "A full-height square crop aligned to the left edge retains the entire cup and saucer.",
+            "The wide version includes coffee beans near the right edge outside that crop."
+          ]
+        }
+      ]
+    }
+  ]
+}
