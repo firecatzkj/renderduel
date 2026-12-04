@@ -1,0 +1,42 @@
+{
+  "id": "comics-camera-03",
+  "title": "Across the chessboard",
+  "width": 1024,
+  "height": 768,
+  "prompt": "Draw a two-panel color comic, read left to right. In the first panel, frame two chess players in profile across a low table. The player with a green cap is on the left facing right and the player with a red braid is on the right facing left. In the second panel move closer on the same side of the table for a tight two-shot of their faces, still looking at each other. Keep the identities clear with the cap and braid. No captions or dialogue.",
+  "required_checks": [
+    "The second panel brings both faces visibly closer than the first, where the board is visible between them.",
+    "The green cap stays on the left looking right and the red braid stays on the right looking left in both panels."
+  ],
+  "category": "comics",
+  "subcategory": "camera",
+  "seed": 42,
+  "model": "qwen",
+  "effective_prompt": "Draw a two-panel color comic, read left to right. In the first panel, frame two chess players in profile across a low table. The player with a green cap is on the left facing right and the player with a red braid is on the right facing left. In the second panel move closer on the same side of the table for a tight two-shot of their faces, still looking at each other. Keep the identities clear with the cap and braid. No captions or dialogue.",
+  "settings": {
+    "precision": "DiT FP8, text encoder FP8 storage/BF16 compute, BF16 context-tiled VAE",
+    "steps_setting": 8,
+    "guidance": 1.0,
+    "generator_device": "cpu",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "batch_size": 1,
+    "load_seconds": 36.39092179998988,
+    "prompt_expansion": false,
+    "phase": "full",
+    "versions": {
+      "torch": "2.9.1+cu128",
+      "diffusers": "0.42.0.dev0",
+      "transformers": "5.22.2",
+      "bitsandbytes": "0.49.2",
+      "accelerate": "1.12.0"
+    }
+  },
+  "status": "ok",
+  "image": "qwen/comics-camera-03.png",
+  "sha256": "c0ec3ced7a3e86b8c6594f473358995fdb9f79a641649362ae1b8ad7ba97d367",
+  "seconds": 18.955147400003625,
+  "generated_at": "2026-12-03T07:50:11.916907+00:00",
+  "peak_cuda_allocated_gib": 19.796864986419678,
+  "peak_cuda_reserved_gib": 20.4765625,
+  "peak_process_rss_gib": 5.353515625
+}

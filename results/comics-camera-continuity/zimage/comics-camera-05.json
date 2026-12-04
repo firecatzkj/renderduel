@@ -1,0 +1,42 @@
+{
+  "id": "comics-camera-05",
+  "title": "The mug belongs to the drummer",
+  "width": 1024,
+  "height": 768,
+  "prompt": "Draw two wordless color comic panels. In panel one look straight down at a small round table. A drummer wearing a striped shirt sits opposite a singer wearing a plain violet sweater. A yellow mug rests on the table right next to the drummer; a closed red notebook rests next to the singer. In panel two show both people and the table from a low side view. Nobody reaches for anything. Keep both objects on the tabletop beside their original owners.",
+  "required_checks": [
+    "The first panel looks down onto the tabletop and the second shows the table and both people from the side.",
+    "In both panels the yellow mug is closest to the striped drummer and the red notebook is closest to the violet singer."
+  ],
+  "category": "comics",
+  "subcategory": "camera",
+  "seed": 42,
+  "model": "zimage",
+  "effective_prompt": "Draw two wordless color comic panels. In panel one look straight down at a small round table. A drummer wearing a striped shirt sits opposite a singer wearing a plain violet sweater. A yellow mug rests on the table right next to the drummer; a closed red notebook rests next to the singer. In panel two show both people and the table from a low side view. Nobody reaches for anything. Keep both objects on the tabletop beside their original owners.",
+  "settings": {
+    "precision": "DiT and text encoder NF4, BF16 compute and VAE",
+    "steps_setting": 9,
+    "guidance": 0.0,
+    "generator_device": "cpu",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "batch_size": 1,
+    "load_seconds": 37.46162470000854,
+    "prompt_expansion": false,
+    "phase": "full",
+    "versions": {
+      "torch": "2.9.1+cu128",
+      "diffusers": "0.42.0.dev0",
+      "transformers": "5.22.2",
+      "bitsandbytes": "0.49.2",
+      "accelerate": "1.12.0"
+    }
+  },
+  "status": "ok",
+  "image": "zimage/comics-camera-05.png",
+  "sha256": "8d1d1971a30dc31a79cade7c6c7f2ed96f6f15da96d0b5e2908e73c7a634b432",
+  "seconds": 3.5864342999993823,
+  "generated_at": "2026-12-03T07:49:04.896825+00:00",
+  "peak_cuda_allocated_gib": 7.851680278778076,
+  "peak_cuda_reserved_gib": 9.71875,
+  "peak_process_rss_gib": 1.9150657653808594
+}

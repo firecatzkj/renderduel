@@ -1,0 +1,42 @@
+{
+  "id": "comics-camera-01",
+  "title": "Window seat, aisle seat",
+  "width": 1024,
+  "height": 768,
+  "prompt": "Draw two equal wordless comic panels side by side in color. Two passengers sit next to each other on the same bench in a train. In the left panel, show them at eye level from across the carriage: the red-coated passenger sits beside the window and the blue-coated passenger sits beside the aisle. In the right panel, look straight down at the seated pair from above. Keep the window edge and the aisle visible so the reader can locate both passengers. Neither passenger moves.",
+  "required_checks": [
+    "The left panel shows the pair from eye level and the right panel shows the same pair from overhead.",
+    "In both panels the red coat is in the window seat and the blue coat is in the adjacent aisle seat."
+  ],
+  "category": "comics",
+  "subcategory": "camera",
+  "seed": 42,
+  "model": "flux",
+  "effective_prompt": "Draw two equal wordless comic panels side by side in color. Two passengers sit next to each other on the same bench in a train. In the left panel, show them at eye level from across the carriage: the red-coated passenger sits beside the window and the blue-coated passenger sits beside the aisle. In the right panel, look straight down at the seated pair from above. Keep the window edge and the aisle visible so the reader can locate both passengers. Neither passenger moves.",
+  "settings": {
+    "precision": "FP8r DiT, NF4 text encoder, FP32 VAE",
+    "steps_setting": 16,
+    "guidance": null,
+    "generator_device": "cpu",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "batch_size": 1,
+    "load_seconds": 29.77301119999902,
+    "prompt_expansion": false,
+    "phase": "pilot",
+    "versions": {
+      "torch": "2.9.1+cu128",
+      "diffusers": "0.42.0.dev0",
+      "transformers": "5.22.2",
+      "bitsandbytes": "0.49.2",
+      "accelerate": "1.12.0"
+    }
+  },
+  "status": "ok",
+  "image": "flux/comics-camera-01.png",
+  "sha256": "892a405e0bce101a038b4d23e3ee6e4d4e720e2599a443f4e67cfcd19f4a7081",
+  "seconds": 5.989645599998767,
+  "generated_at": "2026-12-03T07:45:54.454359+00:00",
+  "peak_cuda_allocated_gib": 11.968600273132324,
+  "peak_cuda_reserved_gib": 15.638671875,
+  "peak_process_rss_gib": 1.9026832580566406
+}

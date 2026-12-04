@@ -57,4 +57,12 @@ The runner writes to `outputs/first-release-v1.0-rc1/`. Restarting the same comm
 
 ### Reading the measurements
 
+The **[comic camera continuity pack](prompts/comics-camera-continuity/)** adds five wordless two-panel briefs, each with two visible checks. [Open the offline comparison](results/comics-camera-continuity/index.html) after extracting the repository. To regenerate this pack using the same model paths as the first release, run:
+
+```sh
+python scripts/run_first_release.py --pack comics-camera-continuity --phase pilot
+python scripts/run_first_release.py --pack comics-camera-continuity --phase full
+python scripts/review_first_release.py full --pack comics-camera-continuity
+```
+
 Each model gets a warm-up before timing. Image generation time excludes checkpoint loading and PNG encoding. Peak GPU memory comes from PyTorch's allocated-memory counter. Peak process RAM is sampled at 100 ms intervals. Each brief has one output per setup. A shared seed makes the setup repeatable on the tested stack, but different model architectures can produce different compositions from that seed.

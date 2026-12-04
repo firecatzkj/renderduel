@@ -1,0 +1,42 @@
+{
+  "id": "comics-camera-02",
+  "title": "Out right, in left",
+  "width": 1024,
+  "height": 768,
+  "prompt": "Draw two wordless comic panels side by side. Follow a cyclist in a yellow jacket riding to the right on a level path. In panel one the camera is beside a bakery and the rider is leaving the frame at its right edge. In panel two the camera is farther along the path beside a fountain; the same rider is entering this new frame at its left edge, still riding to the right. Show the bicycle from the side in both shots.",
+  "required_checks": [
+    "The rider and front wheel point right in both panels.",
+    "The yellow rider is at the right edge of the bakery shot and at the left edge of the fountain shot."
+  ],
+  "category": "comics",
+  "subcategory": "camera",
+  "seed": 42,
+  "model": "moss",
+  "effective_prompt": "Draw two wordless comic panels side by side. Follow a cyclist in a yellow jacket riding to the right on a level path. In panel one the camera is beside a bakery and the rider is leaving the frame at its right edge. In panel two the camera is farther along the path beside a fountain; the same rider is entering this new frame at its left edge, still riding to the right. Show the bicycle from the side in both shots.",
+  "settings": {
+    "precision": "BF16 DiT, NF4 text encoder, FP32 VAE",
+    "steps_setting": 50,
+    "guidance": 3.0,
+    "generator_device": "cpu",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "batch_size": 1,
+    "load_seconds": 41.7197240999958,
+    "prompt_expansion": false,
+    "phase": "full",
+    "versions": {
+      "torch": "2.9.1+cu128",
+      "diffusers": "0.42.0.dev0",
+      "transformers": "5.22.2",
+      "bitsandbytes": "0.49.2",
+      "accelerate": "1.12.0"
+    }
+  },
+  "status": "ok",
+  "image": "moss/comics-camera-02.png",
+  "sha256": "1b2ba8fb47f58befb61e533392177f2d2986b6ab294be9cf64b114eddbb8f33b",
+  "seconds": 35.53846529999282,
+  "generated_at": "2026-12-03T07:53:24.863119+00:00",
+  "peak_cuda_allocated_gib": 18.210871696472168,
+  "peak_cuda_reserved_gib": 20.234375,
+  "peak_process_rss_gib": 1.9723930358886719
+}

@@ -41,6 +41,12 @@ def save(path, obj):
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
+def select_pack(name):
+    global SOURCE, OUT, PILOT
+    SOURCE = ROOT.parent / "prompts" / name
+    OUT = ROOT.parent / "outputs" / name
+    PILOT = tuple(read(SOURCE / "manifest.json")["pilot"])
+
 
 def inputs():
     manifest = read(SOURCE / "manifest.json")
@@ -59,7 +65,7 @@ def inputs():
                 cases.extend(dict(c, category=category["category"], subcategory=group["id"],
                                   seed=manifest["seed"]) for c in group["cases"])
     ids = {c["id"] for c in cases}
-    assert len(cases) == len(ids) == 75 and set(PILOT) <= ids
+    assert len(cases) == len(ids) == manifest["planned_cases"] and set(PILOT) <= ids
     return cases
 
 
@@ -151,14 +157,15 @@ def worker(model, phase):
             raise
 
 
-def run():
+def run(phases=("pilot","full"), pack=None):
     cases = inputs()
-    for phase in ("pilot", "full"):
+    for phase in phases:
         selected = [c for c in cases if phase == "full" or c["id"] in PILOT]
         for model in MODELS:
             print(phase, model, flush=True)
             with (OUT / f"{phase}-{model}.log").open("a", encoding="utf8") as log:
-                subprocess.run([sys.executable, "-u", __file__, "--model", model, "--phase", phase],
+                subprocess.run([sys.executable, "-u", __file__, "--model", model, "--phase", phase,
+                                *(["--pack", pack] if pack else [])],
                                stdout=log, stderr=subprocess.STDOUT, check=True)
         records = [verify(c,m) for c in selected for m in MODELS]
         save(OUT / (phase+"-verified.json"), dict(count=len(records),
@@ -170,12 +177,13 @@ def run():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", choices=MODELS)
+    parser.add_argument("--pack", choices=["comics-camera-continuity"])
     parser.add_argument("--phase", choices=("pilot","full"))
     args = parser.parse_args()
-    if args.phase and not args.model:
-        parser.error("--phase requires --model; omit both to run the pilot and full benchmark")
+    if args.pack:
+        select_pack(args.pack)
     os.environ.update(HF_HUB_OFFLINE="1",HF_HUB_DISABLE_PROGRESS_BARS="1",PYTHONUTF8="1")
     if args.model:
         worker(args.model, args.phase or "pilot")
     else:
-        run()
+        run((args.phase,) if args.phase else ("pilot","full"), args.pack)

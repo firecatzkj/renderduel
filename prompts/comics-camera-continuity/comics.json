@@ -1,0 +1,68 @@
+{
+  "category": "comics",
+  "title": "Manga & Comics",
+  "subcategories": [
+    {
+      "id": "camera",
+      "title": "Keep the scene consistent across camera cuts",
+      "reader_need": "I need readers to locate the same people and props after the camera moves.",
+      "cases": [
+        {
+          "id": "comics-camera-01",
+          "title": "Window seat, aisle seat",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw two equal wordless comic panels side by side in color. Two passengers sit next to each other on the same bench in a train. In the left panel, show them at eye level from across the carriage: the red-coated passenger sits beside the window and the blue-coated passenger sits beside the aisle. In the right panel, look straight down at the seated pair from above. Keep the window edge and the aisle visible so the reader can locate both passengers. Neither passenger moves.",
+          "required_checks": [
+            "The left panel shows the pair from eye level and the right panel shows the same pair from overhead.",
+            "In both panels the red coat is in the window seat and the blue coat is in the adjacent aisle seat."
+          ]
+        },
+        {
+          "id": "comics-camera-02",
+          "title": "Out right, in left",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw two wordless comic panels side by side. Follow a cyclist in a yellow jacket riding to the right on a level path. In panel one the camera is beside a bakery and the rider is leaving the frame at its right edge. In panel two the camera is farther along the path beside a fountain; the same rider is entering this new frame at its left edge, still riding to the right. Show the bicycle from the side in both shots.",
+          "required_checks": [
+            "The rider and front wheel point right in both panels.",
+            "The yellow rider is at the right edge of the bakery shot and at the left edge of the fountain shot."
+          ]
+        },
+        {
+          "id": "comics-camera-03",
+          "title": "Across the chessboard",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw a two-panel color comic, read left to right. In the first panel, frame two chess players in profile across a low table. The player with a green cap is on the left facing right and the player with a red braid is on the right facing left. In the second panel move closer on the same side of the table for a tight two-shot of their faces, still looking at each other. Keep the identities clear with the cap and braid. No captions or dialogue.",
+          "required_checks": [
+            "The second panel brings both faces visibly closer than the first, where the board is visible between them.",
+            "The green cap stays on the left looking right and the red braid stays on the right looking left in both panels."
+          ]
+        },
+        {
+          "id": "comics-camera-04",
+          "title": "On opposite sides of the door",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw two wordless panels showing a visitor in a yellow raincoat and a baker in a white apron facing each other across an open blue bakery door. In the first panel look past the visitor's shoulder from the rainy street into the warmly lit bakery, with the baker's face visible. Reverse the camera in the second panel: look past the baker's shoulder from the shop toward the visitor's face on the rainy street. Keep the doorway visible in each panel.",
+          "required_checks": [
+            "The foreground shoulder changes from yellow raincoat to white apron, and the face beyond changes from baker to visitor.",
+            "The yellow raincoat remains on the rainy street side and the white apron on the shop side in both views."
+          ]
+        },
+        {
+          "id": "comics-camera-05",
+          "title": "The mug belongs to the drummer",
+          "width": 1024,
+          "height": 768,
+          "prompt": "Draw two wordless color comic panels. In panel one look straight down at a small round table. A drummer wearing a striped shirt sits opposite a singer wearing a plain violet sweater. A yellow mug rests on the table right next to the drummer; a closed red notebook rests next to the singer. In panel two show both people and the table from a low side view. Nobody reaches for anything. Keep both objects on the tabletop beside their original owners.",
+          "required_checks": [
+            "The first panel looks down onto the tabletop and the second shows the table and both people from the side.",
+            "In both panels the yellow mug is closest to the striped drummer and the red notebook is closest to the violet singer."
+          ]
+        }
+      ]
+    }
+  ]
+}

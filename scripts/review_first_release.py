@@ -5,6 +5,7 @@ import statistics
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
+import run_first_release as runner
 from run_first_release import MODELS, OUT, PILOT, inputs, read, save, verify
 
 NAMES = dict(zimage="Z-Image Turbo", qwen="Qwen 2.1 Turbo",
@@ -20,7 +21,7 @@ def review(phase):
     sections, records, nav = [], [], []
     cat = None
     if phase == "pilot":
-        sheet = Image.new("RGB",(1000,5*204+24),"white")
+        sheet = Image.new("RGB",(1000,len(cases)*204+24),"white")
         draw = ImageDraw.Draw(sheet)
         font = ImageFont.load_default()
         for i, model in enumerate(MODELS):
@@ -46,7 +47,7 @@ def review(phase):
         rubric = "".join(f'<li>{ESC(x)}</li>' for x in c["required_checks"])
         sections.append(f'<article id="{c["id"]}"><h3>{ESC(c["title"])}</h3><p>{ESC(c["prompt"])}</p><details><summary>Review criteria · {c["width"]} × {c["height"]}</summary><ul>{rubric}</ul></details><div class="grid">{"".join(figs)}</div></article>')
     assert len(records) == gate["count"] == len(indexed)
-    title = "Pilot review" if phase == "pilot" else "Local image model comparison"
+    title = "Pilot review" if phase == "pilot" else ("Comic camera continuity" if OUT.name == "comics-camera-continuity" else "Local image model comparison")
     doc = f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><style>{style}</style><h1>{title}</h1><p>{len(cases)} English briefs · {len(records)} originals · RTX 4090 · seed 42</p><p>Generation time and peak PyTorch allocated GPU memory are shown for each output. Open an image to inspect the original.</p><nav>{"".join(nav)}</nav><main>{"".join(sections)}</main></html>'
     (OUT/("pilot.html" if phase == "pilot" else "index.html")).write_text(doc,encoding="utf8")
     if phase == "pilot":
@@ -63,4 +64,9 @@ def review(phase):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("phase",choices=["pilot","full"])
-    review(parser.parse_args().phase)
+    parser.add_argument("--pack", choices=["comics-camera-continuity"])
+    args = parser.parse_args()
+    if args.pack:
+        runner.select_pack(args.pack)
+        OUT, PILOT = runner.OUT, runner.PILOT
+    review(args.phase)

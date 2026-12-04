@@ -1,0 +1,15 @@
+{
+  "release": "comics-camera-continuity",
+  "language": "en",
+  "task_type": "text-to-image",
+  "track": "fixed-prompt",
+  "seed": 42,
+  "files": [
+    "comics.json"
+  ],
+  "planned_cases": 5,
+  "planned_outputs": 20,
+  "pilot": [
+    "comics-camera-01"
+  ]
+}

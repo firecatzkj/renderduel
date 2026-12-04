@@ -1,0 +1,42 @@
+{
+  "id": "comics-camera-04",
+  "title": "On opposite sides of the door",
+  "width": 1024,
+  "height": 768,
+  "prompt": "Draw two wordless panels showing a visitor in a yellow raincoat and a baker in a white apron facing each other across an open blue bakery door. In the first panel look past the visitor's shoulder from the rainy street into the warmly lit bakery, with the baker's face visible. Reverse the camera in the second panel: look past the baker's shoulder from the shop toward the visitor's face on the rainy street. Keep the doorway visible in each panel.",
+  "required_checks": [
+    "The foreground shoulder changes from yellow raincoat to white apron, and the face beyond changes from baker to visitor.",
+    "The yellow raincoat remains on the rainy street side and the white apron on the shop side in both views."
+  ],
+  "category": "comics",
+  "subcategory": "camera",
+  "seed": 42,
+  "model": "moss",
+  "effective_prompt": "Draw two wordless panels showing a visitor in a yellow raincoat and a baker in a white apron facing each other across an open blue bakery door. In the first panel look past the visitor's shoulder from the rainy street into the warmly lit bakery, with the baker's face visible. Reverse the camera in the second panel: look past the baker's shoulder from the shop toward the visitor's face on the rainy street. Keep the doorway visible in each panel.",
+  "settings": {
+    "precision": "BF16 DiT, NF4 text encoder, FP32 VAE",
+    "steps_setting": 50,
+    "guidance": 3.0,
+    "generator_device": "cpu",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "batch_size": 1,
+    "load_seconds": 41.7197240999958,
+    "prompt_expansion": false,
+    "phase": "full",
+    "versions": {
+      "torch": "2.9.1+cu128",
+      "diffusers": "0.42.0.dev0",
+      "transformers": "5.22.2",
+      "bitsandbytes": "0.49.2",
+      "accelerate": "1.12.0"
+    }
+  },
+  "status": "ok",
+  "image": "moss/comics-camera-04.png",
+  "sha256": "ec583dc4e883fe76d98f01f06598cae854734ed775663aec37a03d811705eb09",
+  "seconds": 35.01267039999948,
+  "generated_at": "2026-12-03T07:54:35.557426+00:00",
+  "peak_cuda_allocated_gib": 18.210917472839355,
+  "peak_cuda_reserved_gib": 20.234375,
+  "peak_process_rss_gib": 1.9805450439453125
+}
